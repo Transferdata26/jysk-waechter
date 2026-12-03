@@ -7,30 +7,30 @@
     "menge": 281
    }
   ],
-  "stamp": "2026-12-02T00:10:38Z",
+  "stamp": "2026-12-02T19:33:04Z",
   "online": 0
  },
  "AT": {
   "available": false,
   "upcoming": [
    {
-    "datum": "2026-12-08",
-    "menge": 85
+    "datum": "9999-12-31",
+    "menge": 0
    }
   ],
-  "stamp": "2026-12-02T00:33:23Z",
-  "online": -1
+  "stamp": "2026-12-03T00:14:37Z",
+  "online": 0
  },
  "NL": {
   "available": false,
   "upcoming": [
    {
     "datum": "2026-12-04",
-    "menge": 428
+    "menge": 446
    }
   ],
-  "stamp": "2026-12-02T01:29:43Z",
-  "online": -2
+  "stamp": "2026-12-02T22:59:39Z",
+  "online": -19
  },
  "CH": {
   "available": false,
@@ -40,7 +40,7 @@
     "menge": 305
    }
   ],
-  "stamp": "2026-12-01T08:23:33Z",
+  "stamp": "2026-12-02T05:00:41Z",
   "online": 0
  }
 }
